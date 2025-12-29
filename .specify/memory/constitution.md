@@ -1,55 +1,59 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT:
+Version change: 1.0.0 → 1.1.0
+Modified principles: Functional Correctness, Clean Code, User-Friendly Interaction, Incremental Progression, Advanced Features, Data Integrity, Platform Constraints, Development Standards, Governance
+Added sections: None
+Removed sections: None
+Templates requiring updates: ✅ updated - .specify/templates/plan-template.md, ✅ updated - .specify/templates/spec-template.md, ✅ updated - .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+# Todo App – Hackathon 2 (Phase 1) Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Functional Correctness
+All Todo features must function correctly with no bugs; Basic Level features (Add, Delete, Update, View, Mark as Complete) must be fully implemented and tested.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+**Rationale**: Ensures reliable user experience and prevents regressions in core functionality.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Clean, Readable, and Maintainable Code
+Code must be clean, readable, and maintainable with meaningful variable names and structured logic; Code must be easy to extend for Phase 2 (web version).
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+**Rationale**: Facilitates future development and reduces maintenance costs as the project evolves.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### User-Friendly Console Interaction
+Provide smooth user flow with clear prompts and outputs; Console-based application with user-friendly interaction.
 
-### [PRINCIPLE_6_NAME]
+**Rationale**: Creates intuitive user experience despite the console-based interface.
 
+### Incremental Feature Progression
+Implement features in order of basic → intermediate → advanced; Intermediate features (Priorities/Tags, Search & Filter, Sorting) should improve usability and organization.
 
-[PRINCIPLE__DESCRIPTION]
+**Rationale**: Enables iterative development and allows for early validation of core functionality.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Advanced Feature Logical Correctness
+Advanced features (Recurring Tasks, Due Dates, Time Reminders) must demonstrate logical correctness; Consistent data handling and clear task state management.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+**Rationale**: Ensures complex features work reliably and don't introduce unexpected behaviors.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Data Integrity and Validation
+Clear input validation and error handling; No external databases (in-memory or local storage only); Meaningful variable names and structured logic.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+**Rationale**: Prevents data corruption and provides robust error handling for user inputs.
+
+## Platform and Technical Constraints
+- Platform: Console-based application
+- No external databases (in-memory or local storage only)
+- Clear input validation and error handling
+- Code must be easy to extend for Phase 2 (web version)
+
+## Development Standards and Success Criteria
+- All Basic Level features work without bugs
+- Intermediate and Advanced features function as intended
+- Smooth user flow with clear prompts and outputs
+- Code is modular, understandable, and reusable
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+All Basic Level features must be fully implemented and tested (Add, Delete, Update, View, Mark as Complete); Intermediate features should improve usability and organization (Priorities/Tags, Search & Filter, Sorting); Advanced features must demonstrate logical correctness (Recurring Tasks, Due Dates, Time Reminders); Consistent data handling and clear task state management.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: 2025-12-29 | **Last Amended**: 2025-12-29
